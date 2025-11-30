@@ -1,0 +1,54 @@
+
+/* a) Apply font size and default font */
+* {
+  font-size: 20px;
+  font-family: 'Delius', sans-serif; /* default font for body text */
+  color: #333;
+}
+
+/* Heading font (your Momo Signature) */
+.momo-signature-regular {
+  font-family: "Momo Signature", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* b) h1 styling */
+h1 {
+  color: darkblue;
+  text-align: center;
+  font-family: "Story Script", cursive; /* second font for headings */
+}
+
+/* c) ID main-title */
+#main-title {
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+/* d) intro-paragraph class */
+.intro-paragraph {
+  font-style: italic;
+  line-height: 1.5;
+}
+
+/* e) content-paragraph uppercase */
+.content-paragraph {
+  text-transform: uppercase;
+}
+
+/* f) emphasize first word of all p elements */
+p::first-word {
+  font-weight: bold;
+}
+
+/* g) nav-link styling */
+.nav-link {
+  color: forestgreen;
+  text-decoration: none;
+}
+
+/* h) color-box text shadow */
+.color-box p {
+  text-shadow: 2px 2px rgba(0, 0, 0, 0.3);
+}
